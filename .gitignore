@@ -1,0 +1,5 @@
+.pio/
+*.ino.bin
+*.ino.map
+build/
+.vscode/
